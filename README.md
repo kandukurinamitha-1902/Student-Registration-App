@@ -5,9 +5,9 @@ Student registration form is a react application in this we can new student deta
 
 
 Features:-
-add student details
-edit student details
-delete student details 
+add student details,
+edit student details,
+delete student details,
 search student Details
 
 Technologies Used:
